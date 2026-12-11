@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build files
+dist/
+build/
+coverage/
+
+# System files
+.DS_Store
+
+# Archives and backups
+*.zip
+*.backup.js
+# Backup files
+*.backup.*
