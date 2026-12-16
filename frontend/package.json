@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev",
+    "dev": "node init && next dev -p 3000",
     "build": "node init && next build",
     "start": "node init && next start",
     "lint": "eslint"
@@ -24,3 +24,5 @@
     "typescript": "^5"
   }
 }
+
+

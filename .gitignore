@@ -13,12 +13,18 @@ dist/
 build/
 coverage/
 
+# Local database backups
+*.dump
+
+# Editor settings
+
 # System files
 .DS_Store
 
 # Archives and backups
 *.zip
 *.backup.js
-# Backup files
 *.backup.*
+
+# Existing project configuration
 config.bat
