@@ -3,7 +3,7 @@
 
 import { FormEvent, useState } from "react";
 
-const API_URL = "http://localhost:5050";
+import { API_URL } from "@/lib/api";
 
 type ChatMessage = {
   role: "user" | "assistant";

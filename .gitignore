@@ -1,4 +1,6 @@
 # Environment variables and secrets
+.env
+.env.*
 !.env.example
 
 # Dependencies
@@ -13,12 +15,19 @@ dist/
 build/
 coverage/
 
+# Local database backups
+*.dump
+
+# Editor settings
+.vscode/
+
 # System files
 .DS_Store
 
 # Archives and backups
 *.zip
 *.backup.js
-# Backup files
 *.backup.*
+
+# Existing project configuration
 config.bat

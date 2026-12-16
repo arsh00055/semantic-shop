@@ -29,8 +29,7 @@ type CartItem = {
   price: number | string;
 };
 
-const API_URL = "http://localhost:5050";
-
+import { API_URL } from "@/lib/api";
 function formatPrice(value: number | string | undefined) {
   const price = Number(value ?? 0);
 
